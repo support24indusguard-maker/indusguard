@@ -1,0 +1,1 @@
+“IndusGuard is an intelligent energy monitoring solution designed for industries. It provides real-time data, alerts for abnormal energy usage, and detailed reports that help businesses reduce electricity costs and improve operational efficiency.”
